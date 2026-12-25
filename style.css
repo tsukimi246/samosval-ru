@@ -60,16 +60,19 @@ header {
 }
 
 .banner {
-    background: #202020;
+    background-color: #202020;
+    background-image: linear-gradient(90deg, rgba(0,0,0,0.78), rgba(0,0,0,0.45) 45%, rgba(0,0,0,0.09)), url("images/hero.png");
+    background-size: cover;
+    background-position: center;
     color: white;
 }
 
 .banner-grid {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: 1fr;
     align-items: center;
-    gap: 30px;
     max-width: 1200px;
+    min-height: 570px;
     margin: auto;
     padding: 55px 25px;
 }
@@ -106,9 +109,8 @@ h1 {
     font-weight: 600;
 }
 
-.banner-image img {
-    width: 100%;
-    display: block;
+.banner-text {
+    max-width: 580px;
     animation: truck-move 4s infinite ease-in-out;
 }
 
@@ -124,9 +126,9 @@ h1 {
 }
 
 @keyframes truck-move {
-    0% { transform: translateX(0); }
-    50% { transform: translateX(8px) translateY(-5px); }
-    100% { transform: translateX(0); }
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-5px); }
+    100% { transform: translateY(0); }
 }
 
 @keyframes road-move {
@@ -385,7 +387,15 @@ footer {
         padding: 30px 18px;
     }
 
-    .banner-image { grid-row: 1; }
+    .banner {
+        background-position: 66% center;
+        background-image: linear-gradient(0deg, rgba(0,0,0,0.82), rgba(0,0,0,0.28)), url("images/hero.png");
+    }
+
+    .banner-grid {
+        min-height: 510px;
+        align-items: end;
+    }
 
     h1 { font-size: 34px; }
 
